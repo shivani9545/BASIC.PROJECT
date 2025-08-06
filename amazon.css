@@ -1,0 +1,248 @@
+*{
+   margin: 0px;
+   font-family: Arial;  
+   border:border-box ;
+}
+.navbar{
+   justify-content: space-evenly;
+   align-items: center;
+   display: flex;
+   height: 60px;
+   background-color:#0f1111;
+   color:white;
+
+}
+/* box1 */
+.nav-logo{
+   height:50px;
+   width:100px;
+}
+.logo{
+   background-image: url("amazon_logo\ \(1\).png");
+   background-size: cover;
+   height: 50px;
+   width: 100%;
+}
+.border{
+   border:1.5px solid transparent;
+}
+.border:hover{
+   border: 1.5px solid white;
+}
+
+/* 2ndbox */
+.add-1st{
+   margin-left: 15px;
+   color:#cccccc;
+   font-size:0.85rem;
+}
+.add-2nd{
+   font-weight: 700;
+   font-size:1rem;
+   margin-left: 3px;
+}
+.add-icon{
+   display:flex;
+   align-items:center;
+}
+
+/* 3rdbox */
+.nav-search{
+   justify-content: space-evenly;
+   display:flex;
+   background-color:#febd68;
+   width:700px;
+   height: 37px;
+   border-radius:4px
+}
+.nav-search:hover{
+   border:2px solid orange
+}
+.search-select{
+   background-color: #f3f3f3;
+   color:#0f1111;
+   width: 50px;
+   text-align: center;
+   border-top-left-radius: 4px;
+   border-bottom-left-radius:4px ;
+   border: none;
+}
+.search-input{
+   width:100%;
+   font-size: 1rem;
+   border:none;
+}
+.search-icon{
+   font-size:1.2rem;
+   display:flex;
+   justify-content: center;
+   align-items: center;
+   color:#0f1111;
+   width: 45px;
+}
+
+/* box4rth this is of select language  */
+/* .select-language{
+   height:40px;
+   width:40px;
+   background-color: antiquewhite;
+}
+.lang{
+   display: flex;
+   color: white;
+   width:20px;
+} */
+
+/* box5 */
+.nav-1st{
+   font-size: 0.7rem;
+}
+.nav-2nd{
+   font-size: 1rem;
+   font-weight: 800;
+}
+.nav-cart i {
+   font-size:35px;
+}
+.nav-cart{
+   font-size:1rem;
+   font-weight: 700;
+}
+/* pannel */
+.pannel{
+   align-items: center;
+   justify-content:space-evenly;
+   display: flex;
+   height:39px;
+   background-color:#222f3d;
+   color:white;
+}
+.pannel-ops p{
+   margin-left:20px ;
+   display:inline;
+}
+.pannel-ops{
+   font-size: o.9rem;
+   font-weight:700 ;
+   
+   width:95%;
+}
+
+.hero-section{
+   
+   align-items: flex-end;
+   display:flex;
+   justify-content: center;
+   height:380px;
+   background-size: cover;
+   background-image: url("body-background-img.jpg");
+}
+.hero-msg{
+   margin-bottom: 55px;
+   width:95%;
+   font-size: 0.85rem;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height:40px;
+   background-color: white;
+   color: black;
+}
+.hero-msg a{
+   color:#007185;
+}
+.item-section{
+   justify-content: space-evenly;
+   display: flex;
+   flex-wrap: wrap;
+   background-image: url(body-background-img.jpg);
+   background-size: 500%;
+}
+
+.box{
+   padding:20px 15px 0px;
+   
+   height: 400px;
+   width: 30%;
+   /* border:2px solid gold; */
+   background-color: #f3f3f3;
+
+}
+.box1-img{
+   background-size: cover;
+   height:300px;
+   margin-top: 1rem;
+   margin-bottom: 1rem;
+}
+
+.item-section p{
+   color:#007185;
+}
+footer{
+   margin-top: 15px;
+}
+.foot-pannel1{
+   background-color:#37475a;
+   color:white;
+   height: 50px;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   font-size: 0.95rem;
+}
+.foot-pannel2{
+   height:300px;
+   background-color: #222f3d;
+   color: white;
+   display: flex;
+   justify-content:space-evenly;
+
+}
+ul{
+   margin-top: 50px;
+}
+ul p {
+   font-size: 16px;
+   font-weight: 700;
+}
+ul a {
+   display: block;
+   font-size: 0.85rem;
+   margin-top:10px;
+   color:#dddddd
+}
+.foot-pannel3{
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   height:70px;
+   background-color:#222f3d ;
+   border-top:0.5px solid white;
+}
+.pannel-logo{
+      background-image: url("amazon_logo\ \(1\).png");
+   background-size: cover;
+   height: 50px;
+   width: 100px;
+}
+.foot-pannel4{
+   height: 80px;
+   background-color:#0f1111;
+   color:white;
+   /* display: flex;
+   justify-content: center;
+   align-items: center; */
+}
+.pages{
+   padding-top: 25px;
+   text-align: center;
+   font-size: 0.7rem;
+}
+.copyright{
+   padding-top: 5px;
+   text-align: center;
+     font-size: 0.7rem;
+}
+.pages a{
+   margin-left: 15px;
+}
